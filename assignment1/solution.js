@@ -117,21 +117,3 @@ function splitIntoWords(str) {
   return str.split(" "); // Use the split function to divide the string into an array of words based on spaces
 }
 console.log(splitIntoWords("The quick brown fox")); // ["The", "quick", "brown", "fox"]
-
-module.exports = {
-  stringToNumberPlus7,  
-  checkFalsy,
-  printOddNumbers,
-  getEvenNumbers,
-  mergeArrays,
-  getDayOfWeek,
-  getStringLengths,
-  checkDivisibility,
-  square,
-  describePerson,
-  sumAll,
-  delayedSuccess,
-  findLargest,
-  getKeys,
-  splitIntoWords,
-};
