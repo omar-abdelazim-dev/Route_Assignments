@@ -87,7 +87,7 @@ function describePerson(person) {
 console.log(describePerson({ name: "Omar abdelazim", age: 21 })); // "Omar abdelazim is 21 years old"
 
 // 11. Accept multiple parameters and return their sum.
-function sumAll(...numbers) {
+function sumAll(...numbers) { // Use the rest parameter syntax to accept multiple arguments as an array called numbers
   return numbers.reduce((total, num) => total + num, 0); // Use the reduce function to calculate the sum of all numbers passed as arguments,, The initial value of total is set to 0, and each number is added to it in each iteration
 }
 console.log(sumAll(1, 2, 3, 4, 5)); // 15
